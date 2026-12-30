@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# ALD_NPU (8-Neuron Dual-Core Zynq NPU)
+# Advanced Logic Design NPU
 
 8-Neuron Neural Processing Unit (NPU) accelerator for the **Advanced Logic Design** Exam Project, targeting the **Xilinx Zynq-7000 (`xc7z020clg484-1` / Digilent ZedBoard)**.
 
