@@ -1,6 +1,6 @@
 # Advanced Logic Design NPU
 
-8-Neuron Neural Processing Unit (NPU) accelerator for the **Advanced Logic Design** Exam Project, targeting the **Xilinx Zynq-7000 (`xc7z020clg484-1` / Digilent ZedBoard)**.
+8-Neuron Neural Processing Unit (NPU) accelerator for the **Advanced Logic Design** Exam Project, targeting the **Zedboard Zynq-7000**.
 
 The system pairs **two 4-neuron VHDL AXI4-Lite IP cores** (`npu_4n_0` + `npu_4n_1` = **8 physical hardware neurons**) with a **dual-core Cortex-A9 bare-metal AMP C FSM** running across both Zynq cores (`ps7_cortexa9_0` + `ps7_cortexa9_1`).
 
