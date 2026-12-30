@@ -1,0 +1,36 @@
+# Ignore build output directory
+/build
+/export
+
+# Ignore object files and dependent files
+*.o
+*.d
+
+# Ignore logs folder and log files
+/logs
+*.log
+
+# Ignore lock files
+*.lock
+
+# Ignore binary and programmable device images
+*.bin
+*.pdi
+.vitisWorkspace.json
+
+# Vitis IDE workspace metadata and logs
+_ide/logs/
+_ide/.wsdata/
+.rigel_lopper/
+
+# Vivado generated directories and temporary files
+*.jou
+*.pb
+*.str
+.Xil/
+vivado/**/*.cache/
+vivado/**/*.hw/
+vivado/**/*.ip_user_files/
+vivado/**/*.sim/
+vivado/**/*.tmp/
+vivado/ip_repo/edit_*
